@@ -80,11 +80,9 @@ Automações de referência com dados fictícios, testes, CI e demo ao vivo. Por
 | [**Conciliação Bancária Automatizada**](https://github.com/diegomichelsen/bank-reconciliation-automation) | ERP × extrato diário, divergências por severidade, Excel, e-mail e alerta · [demo](https://diegomichelsen.github.io/bank-reconciliation-automation/) | Python, pandas, GitHub Actions | 🟢 No ar |
 | [**Triagem Inteligente de Documentos**](https://github.com/diegomichelsen/intelligent-document-triage) | Classificação, extração e roteamento de documentos com IA e RAG | n8n, RAG, LLM, Python | 🟡 Em breve |
 | [**Operational Intelligence Hub**](https://github.com/diegomichelsen/enterprise-operational-intelligence-hub) | KPIs de todas as áreas em uma interface única | HTML, JS, Python, SQL | ⚪ Planejado |
-| [**LeadFlow AI**](https://github.com/diegomichelsen/leadflow-ai) | Captação, deduplicação e qualificação de leads com integração a CRM | n8n, Python, Webhooks | ⚪ Planejado |
 
 ---|---|---|---|
 | [**AI Support Intelligence**](https://github.com/diegomichelsen/ai-support-intelligence) | Auditoria de atendimentos com IA, scoring, CSAT justificado e contestações | Python, FastAPI, PostgreSQL, n8n, Docker | 🟡 Em desenvolvimento |
-| [**LeadFlow AI**](https://github.com/diegomichelsen/leadflow-ai) | Captação, deduplicação e qualificação de leads com integração a CRM | n8n, Python, Webhooks | ⚪ Planejado |
 | [**Finance Intelligence**](https://github.com/diegomichelsen/finance-intelligence) | Conciliação financeira e detecção de divergências | Python, SQL, PostgreSQL | ⚪ Planejado |
 | [**Operational Intelligence Hub**](https://github.com/diegomichelsen/enterprise-operational-intelligence-hub) | KPIs de todas as áreas em uma interface única | HTML, JS, Python, SQL | ⚪ Planejado |
 | [**Automation Control Tower**](https://github.com/diegomichelsen/automation-control-tower) | Observabilidade das automações: falhas, retentativas e incidentes | FastAPI, PostgreSQL, n8n | ⚪ Planejado |
