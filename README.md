@@ -19,16 +19,25 @@
 
 ## 👨‍💻 Sobre mim
 
-Mais de **10 anos em Operações**, os últimos dedicados a encontrar gargalos e eliminá-los com automação. Hoje atuo como **Analista de Suporte N3 com foco em Automação e Integrações**, construindo pipelines no n8n, integrações via APIs REST e webhooks, modelagem de dados no BigQuery e agentes de IA aplicados à operação.
+Mais de **10 anos em Operações**, hoje como **Analista de Suporte N3 em Automação e Integrações**. Projeto automações com IA de ponta a ponta, do webhook ao painel, com foco em IA em que dá para confiar: regra crítica no código, não no prompt, e humano no circuito quando a máquina não deve decidir sozinha.
 
-Curso **Análise e Desenvolvimento de Sistemas** e uso este GitHub para documentar, com código e arquitetura, o tipo de solução que construo no dia a dia.
+**O que demonstro nos repositórios abaixo, com código, testes e demo:**
+
+- 🤖 **Agentes de IA com ferramentas e guardrails**: tool use com Claude, autenticação, confirmação, alçada, limite de passos, defesa contra prompt injection e fallback determinístico
+- 📚 **RAG com citação de fonte e recusa** quando a resposta não está na base; saída estruturada com checagem de grounding
+- ✅ **Avaliação automática de LLM como gate no CI** (30 casos, 0% de alucinação)
+- 🙋 **Human-in-the-loop**: transbordo com resumo, motivo e SLA; filas de revisão com limiar de confiança e trilha de auditoria
+- 🔗 **Orquestração com n8n e webhooks**, APIs em **Python/FastAPI**, Docker Compose
+- 🛡️ **Confiabilidade**: idempotência, retry com backoff e jitter, circuit breaker, DLQ, alertas deduplicados
+- 📈 **Observabilidade**: logs estruturados, SLOs com error budget, métricas Prometheus
+- 🧪 **Qualidade de dados e testes**: validação de contrato, gabaritos plantados, 161 testes com pytest, CI/CD com GitHub Actions
 
 ```yaml
 cargo_atual:   Analista de Suporte N3 — Automação e Integrações
-foco:          iPaaS, APIs REST, pipelines de dados, IA aplicada
+foco:          agentes de IA, RAG, n8n, APIs, confiabilidade de automações
 formacao:      ADS (em curso) · Pós em Gestão Estratégica de Pessoas
 idiomas:       Português (nativo), Inglês (profissional)
-buscando:      Automação, Integrações, AI Ops, Dados
+buscando:      Automação, Integrações, AI Engineering, AI Ops
 ```
 
 ---
@@ -48,6 +57,8 @@ buscando:      Automação, Integrações, AI Ops, Dados
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
   <img src="https://img.shields.io/badge/Intercom-1F8DED?style=for-the-badge&logo=intercom&logoColor=white"/>
@@ -62,16 +73,13 @@ buscando:      Automação, Integrações, AI Ops, Dados
 
 > 🌐 **Portfólio completo, com demos ao vivo, resultados e certificados: [diegomichelsen.github.io](https://diegomichelsen.github.io/#projetos)**
 
-- 🛰️ [**SENTINEL**](https://github.com/diegomichelsen/flow-observability): observabilidade e confiabilidade de automações · [demo](https://diegomichelsen.github.io/flow-observability/)
-- 🎧 [**Auditoria de Atendimento com IA**](https://github.com/diegomichelsen/customer-support-quality-assurance): triagem + RAG + agente auditor · [demo](https://diegomichelsen.github.io/customer-support-quality-assurance/)
-- 🏦 [**Conciliação Bancária Automatizada**](https://github.com/diegomichelsen/bank-reconciliation-automation): ERP × extrato diário com alertas · [demo](https://diegomichelsen.github.io/bank-reconciliation-automation/)
-- 📄 [**Triagem Inteligente de Documentos**](https://github.com/diegomichelsen/intelligent-document-triage): em breve
-
----|---|---|---|
-| [**AI Support Intelligence**](https://github.com/diegomichelsen/ai-support-intelligence) | Auditoria de atendimentos com IA, scoring, CSAT justificado e contestações | Python, FastAPI, PostgreSQL, n8n, Docker | 🟡 Em desenvolvimento |
-| [**Finance Intelligence**](https://github.com/diegomichelsen/finance-intelligence) | Conciliação financeira e detecção de divergências | Python, SQL, PostgreSQL | ⚪ Planejado |
-| [**Operational Intelligence Hub**](https://github.com/diegomichelsen/enterprise-operational-intelligence-hub) | KPIs de todas as áreas em uma interface única | HTML, JS, Python, SQL | ⚪ Planejado |
-| [**Automation Control Tower**](https://github.com/diegomichelsen/automation-control-tower) | Observabilidade das automações: falhas, retentativas e incidentes | FastAPI, PostgreSQL, n8n | ⚪ Planejado |
+| Projeto | O que demonstra | Prova | Links |
+|---|---|---|---|
+| 🛰️ [**SENTINEL**](https://github.com/diegomichelsen/flow-observability) | Confiabilidade e observabilidade de automações: retry, circuit breaker, DLQ, idempotência, revisão humana, SLOs | 0 efeito duplicado em 5 cenários de falha · 41 testes | [demo](https://diegomichelsen.github.io/flow-observability/) |
+| 🤖 [**AI Support Agent**](https://github.com/diegomichelsen/ai-support-agent) | Agente bancário com tool use, guardrails, RAG com citação e transbordo para humano | avaliação 30/30 no CI, 0% alucinação · 44 testes | [demo](https://diegomichelsen.github.io/ai-support-agent/) |
+| 🎧 [**Auditoria de Atendimento com IA**](https://github.com/diegomichelsen/customer-support-quality-assurance) | Triagem + RAG de regras + agente auditor com saída estruturada | 66/66 infrações do gabarito, 0 falso positivo · 39 testes | [demo](https://diegomichelsen.github.io/customer-support-quality-assurance/) |
+| 📄 [**Triagem Inteligente de Documentos**](https://github.com/diegomichelsen/intelligent-document-triage) | n8n + webhooks + OCR + agente com RAG + validação campo a campo + revisão humana | 15/15 no gabarito, 67% automatizado · 30 testes | [demo](https://diegomichelsen.github.io/intelligent-document-triage/) |
+| 🏦 [**Conciliação Bancária**](https://github.com/diegomichelsen/bank-reconciliation-automation) | ERP × extrato diário, divergências por severidade, Excel e alertas | 93,6% conciliado em ~0,2 s · 7 testes | [demo](https://diegomichelsen.github.io/bank-reconciliation-automation/) |
 
 ---
 
@@ -99,5 +107,5 @@ buscando:      Automação, Integrações, AI Ops, Dados
 ---
 
 <p align="center">
-  <em>Construindo automações confiáveis com Python, APIs, dados e IA.</em>
+  <em>Agentes de IA, RAG e automações confiáveis com Python, n8n e APIs.</em>
 </p>
