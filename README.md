@@ -33,17 +33,6 @@ buscando:      Automação, Integrações, AI Ops, Dados
 
 ---
 
-## 🏆 Resultados que já entreguei
-
-| Iniciativa | Impacto |
-|---|---|
-| Auditoria de qualidade com IA (n8n + OpenAI + Python) | Cobertura de auditoria de **~10% manual para ~90% automatizada** |
-| CSAT justificado | IA separa falha humana de instabilidade sistêmica e gera abonos automáticos |
-| Alertas operacionais | Pipelines com carga incremental no BigQuery e alertas no Slack a cada 6h |
-| Hub de inteligência operacional | Portal web em código substituindo dashboards estáticos |
-
----
-
 ## 🛠️ Core Tech Stack
 
 <p align="center">
@@ -71,33 +60,18 @@ buscando:      Automação, Integrações, AI Ops, Dados
 
 ## 🚀 Projetos
 
-Automações de referência com dados fictícios, testes, CI e demo ao vivo. Portfólio completo em **[diegomichelsen.github.io](https://diegomichelsen.github.io/#projetos)**.
+> 🌐 **Portfólio completo, com demos ao vivo, resultados e certificados: [diegomichelsen.github.io](https://diegomichelsen.github.io/#projetos)**
 
-| Projeto | O que resolve | Stack | Status |
-|---|---|---|---|
-| [**SENTINEL · Observabilidade de automações**](https://github.com/diegomichelsen/flow-observability) | Retry com backoff, circuit breaker, DLQ, idempotência, IA com revisão humana e alertas por severidade · [demo](https://diegomichelsen.github.io/flow-observability/) | Python, FastAPI, GitHub Actions | 🟢 No ar |
-| [**Auditoria de Atendimento com IA**](https://github.com/diegomichelsen/customer-support-quality-assurance) | Triagem + RAG de regras + agente auditor: nota por conversa e score por analista · [demo](https://diegomichelsen.github.io/customer-support-quality-assurance/) · [simulador](https://diegomichelsen.github.io/customer-support-quality-assurance/simulador.html) | n8n, RAG, Claude, Docker, FastAPI | 🟢 No ar |
-| [**Conciliação Bancária Automatizada**](https://github.com/diegomichelsen/bank-reconciliation-automation) | ERP × extrato diário, divergências por severidade, Excel, e-mail e alerta · [demo](https://diegomichelsen.github.io/bank-reconciliation-automation/) | Python, pandas, GitHub Actions | 🟢 No ar |
-| [**Triagem Inteligente de Documentos**](https://github.com/diegomichelsen/intelligent-document-triage) | Classificação, extração e roteamento de documentos com IA e RAG | n8n, RAG, LLM, Python | 🟡 Em breve |
-| [**Operational Intelligence Hub**](https://github.com/diegomichelsen/enterprise-operational-intelligence-hub) | KPIs de todas as áreas em uma interface única | HTML, JS, Python, SQL | ⚪ Planejado |
+- 🛰️ [**SENTINEL**](https://github.com/diegomichelsen/flow-observability): observabilidade e confiabilidade de automações · [demo](https://diegomichelsen.github.io/flow-observability/)
+- 🎧 [**Auditoria de Atendimento com IA**](https://github.com/diegomichelsen/customer-support-quality-assurance): triagem + RAG + agente auditor · [demo](https://diegomichelsen.github.io/customer-support-quality-assurance/)
+- 🏦 [**Conciliação Bancária Automatizada**](https://github.com/diegomichelsen/bank-reconciliation-automation): ERP × extrato diário com alertas · [demo](https://diegomichelsen.github.io/bank-reconciliation-automation/)
+- 📄 [**Triagem Inteligente de Documentos**](https://github.com/diegomichelsen/intelligent-document-triage): em breve
 
 ---|---|---|---|
 | [**AI Support Intelligence**](https://github.com/diegomichelsen/ai-support-intelligence) | Auditoria de atendimentos com IA, scoring, CSAT justificado e contestações | Python, FastAPI, PostgreSQL, n8n, Docker | 🟡 Em desenvolvimento |
 | [**Finance Intelligence**](https://github.com/diegomichelsen/finance-intelligence) | Conciliação financeira e detecção de divergências | Python, SQL, PostgreSQL | ⚪ Planejado |
 | [**Operational Intelligence Hub**](https://github.com/diegomichelsen/enterprise-operational-intelligence-hub) | KPIs de todas as áreas em uma interface única | HTML, JS, Python, SQL | ⚪ Planejado |
 | [**Automation Control Tower**](https://github.com/diegomichelsen/automation-control-tower) | Observabilidade das automações: falhas, retentativas e incidentes | FastAPI, PostgreSQL, n8n | ⚪ Planejado |
-
----
-
-## 🎓 Certificações
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Intercom-Support%20Architecture%20%26%20AI%20Workflows-1F8DED?style=flat-square&logo=intercom&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n%20Academy-APIs%20%26%20Connected%20Workflows-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Microsoft-Data%20Analysis-0078D4?style=flat-square" />
-  <img src="https://img.shields.io/badge/Microsoft-Business%20Analysis-0078D4?style=flat-square" />
-</p>
 
 ---
 
