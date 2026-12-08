@@ -24,14 +24,14 @@ Mais de **10 anos em Operações**, hoje como **Analista de Suporte N3 em Automa
 **O que demonstro nos repositórios abaixo, com código, testes e demo:**
 
 - 🤖 **Agentes de IA com ferramentas e guardrails**: tool use com Claude, autenticação, confirmação, alçada, limite de passos, defesa contra prompt injection e fallback determinístico
-- 📚 **RAG com citação de fonte e recusa** quando a resposta não está na base; saída estruturada com checagem de grounding; nota de lead explicável em que cada critério cita o ICP
+- 📚 **RAG com citação de fonte e recusa** quando a resposta não está na base; saída estruturada com checagem de grounding; nota de lead explicável em que cada critério cita o ICP; nota de currículo explicada requisito a requisito, com evidência e a vaga citada
 - ✅ **Avaliação automática de LLM como gate no CI** (30 casos, 0% de alucinação)
-- 🙋 **Human-in-the-loop**: transbordo com resumo, motivo e SLA; filas de revisão com limiar de confiança e trilha de auditoria; nenhuma mensagem comercial sai sem aprovação humana
+- 🙋 **Human-in-the-loop**: transbordo com resumo, motivo e SLA; filas de revisão com limiar de confiança e trilha de auditoria; nenhuma mensagem comercial sai sem aprovação humana; IA de triagem que nunca reprova, decisão final só por pessoa identificada
 - 🔗 **Orquestração com n8n e webhooks**, APIs em **Python/FastAPI**, Docker Compose
 - 🛡️ **Confiabilidade**: idempotência (inclusive deduplicação de leads entre fontes), retry com backoff e jitter, circuit breaker, DLQ, alertas deduplicados
 - 📈 **Observabilidade**: logs estruturados, SLOs com error budget, métricas Prometheus
-- 🧪 **Qualidade de dados e testes**: validação de contrato, gabaritos plantados, LGPD (opt-out e base legal antes do contato), 186 testes com pytest, CI/CD com GitHub Actions
-- 📊 **Relatórios automáticos**: diário e semanal em HTML, PDF e e-mail, com funil e KPIs
+- 🧪 **Qualidade de dados e testes**: validação de contrato, gabaritos plantados, LGPD (opt-out e base legal antes do contato, perfil cego, exclusão a pedido), equidade medida (regra dos 4/5 + Fisher), 218 testes com pytest, CI/CD com GitHub Actions
+- 📊 **Relatórios automáticos**: diário e semanal em HTML, PDF e e-mail, com funil e KPIs; agenda de entrevistas sem conflito com convite .ics
 
 **💼 Hoje, como N3 de Automação e Integrações:**
 
@@ -135,6 +135,7 @@ buscando:      Automação, Integrações, AI Engineering, AI Ops
 | 🛰️ [**SENTINEL**](https://github.com/diegomichelsen/flow-observability) | Confiabilidade e observabilidade de automações: retry, circuit breaker, DLQ, idempotência, revisão humana, SLOs | 0 efeito duplicado em 5 cenários de falha · 41 testes | [demo](https://diegomichelsen.github.io/flow-observability/) |
 | 🤖 [**AI Support Agent**](https://github.com/diegomichelsen/ai-support-agent) | Agente bancário com tool use, guardrails, RAG com citação e transbordo para humano | avaliação 30/30 no CI, 0% alucinação · 44 testes | [demo](https://diegomichelsen.github.io/ai-support-agent/) |
 | 🎯 [**Radar · Prospecção 24 h**](https://github.com/diegomichelsen/ai-lead-prospector) | Prospecção B2B com n8n: 5 fontes com retry, deduplicação idempotente, nota explicável com RAG (BM25), mensagem com guardrails e aprovação humana, LGPD, relatórios HTML/PDF/e-mail | 237 registros → 110 leads únicos, avaliação 30/30 no CI · 25 testes | [demo](https://diegomichelsen.github.io/ai-lead-prospector/) |
+| 🧑‍💼 [**Copiloto de Recrutamento**](https://github.com/diegomichelsen/ai-recruiting-copilot) | Triagem de currículos com n8n: 4 fontes com retry, OCR, perfil cego, nota explicada requisito a requisito com RAG, IA que nunca reprova, agenda de entrevistas, equidade medida, LGPD | 202 registros → 156 candidaturas, 36 entrevistas sem conflito, 395 dados pessoais fora da nota, avaliação 32/32 no CI · 32 testes | [demo](https://diegomichelsen.github.io/ai-recruiting-copilot/) |
 | 🎧 [**Auditoria de Atendimento com IA**](https://github.com/diegomichelsen/customer-support-quality-assurance) | Triagem + RAG de regras + agente auditor com saída estruturada | 66/66 infrações do gabarito, 0 falso positivo · 39 testes | [demo](https://diegomichelsen.github.io/customer-support-quality-assurance/) |
 | 📄 [**Triagem Inteligente de Documentos**](https://github.com/diegomichelsen/intelligent-document-triage) | n8n + webhooks + OCR + agente com RAG + validação campo a campo + revisão humana | 15/15 no gabarito, 67% automatizado · 30 testes | [demo](https://diegomichelsen.github.io/intelligent-document-triage/) |
 | 🏦 [**Conciliação Bancária**](https://github.com/diegomichelsen/bank-reconciliation-automation) | ERP × extrato diário, divergências por severidade, Excel e alertas | 93,6% conciliado em ~0,2 s · 7 testes | [demo](https://diegomichelsen.github.io/bank-reconciliation-automation/) |
