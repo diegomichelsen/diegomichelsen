@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Diego Michelsen — automação e integrações de sistemas" width="100%" />
+  <img src="./banner.svg" alt="Diego Michelsen — automação inteligente e IA aplicada à operação" width="100%" />
 </div>
 
 <p align="center">
