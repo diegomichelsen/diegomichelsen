@@ -32,6 +32,12 @@ Mais de **10 anos em Operações**, hoje como **Analista de Suporte N3 em Automa
 - 📈 **Observabilidade**: logs estruturados, SLOs com error budget, métricas Prometheus
 - 🧪 **Qualidade de dados e testes**: validação de contrato, gabaritos plantados, 161 testes com pytest, CI/CD com GitHub Actions
 
+**💼 Hoje, como N3 de Automação e Integrações:**
+
+- 🛰️ Criei uma **plataforma própria com conectores** que recebem os dados de todas as automações e centralizam visualmente a operação (execuções, falhas, filas e alertas). Versão de referência aberta: [SENTINEL](https://github.com/diegomichelsen/flow-observability).
+- 📚 Auditoria multiagente com **RAG** sobre os procedimentos internos, revisor contra falso positivo e juiz de abono do CSAT.
+- 🔁 Falhas tratadas com inteligência: **idempotência** com replay seguro de webhooks, **retries** só para falhas transitórias (backoff exponencial, jitter, Retry-After), **circuit breaker** por conector e **DLQ** reprocessável.
+
 ```yaml
 cargo_atual:   Analista de Suporte N3 — Automação e Integrações
 foco:          agentes de IA, RAG, n8n, APIs, confiabilidade de automações
@@ -42,30 +48,80 @@ buscando:      Automação, Integrações, AI Engineering, AI Ops
 
 ---
 
-## 🛠️ Core Tech Stack
+## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,gcp,git,github,vscode,html,css,js&perline=11" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,postgres,sqlite,supabase,gcp,githubactions,git,github,html,css,js&perline=13" alt="Python, FastAPI, Docker, PostgreSQL, SQLite, Supabase, Google Cloud, GitHub Actions, Git, GitHub, HTML, CSS, JS"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Webhooks-2C3E50?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Intercom-1F8DED?style=for-the-badge&logo=intercom&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"/>
+**🤖 IA e LLMs**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API"/>
+  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/Agentes%20de%20IA-5A4FCF?style=for-the-badge" alt="Agentes de IA"/>
+  <img src="https://img.shields.io/badge/Tool%20use-5A4FCF?style=for-the-badge" alt="Tool use"/>
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Guardrails-B42318?style=for-the-badge" alt="Guardrails"/>
+  <img src="https://img.shields.io/badge/Evals%20no%20CI-2E7D32?style=for-the-badge" alt="Evals no CI"/>
+  <img src="https://img.shields.io/badge/Saída%20estruturada-37474F?style=for-the-badge" alt="Saída estruturada"/>
 </p>
+
+**🔗 Orquestração e integrações**
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Webhooks-2C3E50?style=for-the-badge" alt="Webhooks"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make"/>
+  <img src="https://img.shields.io/badge/Intercom-1F8DED?style=for-the-badge&logo=intercom&logoColor=white" alt="Intercom"/>
+  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge" alt="Slack"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence"/>
+</p>
+
+**🗄️ Dados, documentos e BI**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/OCR%20Tesseract-5C6BC0?style=for-the-badge" alt="OCR Tesseract"/>
+  <img src="https://img.shields.io/badge/Excel%20openpyxl-217346?style=for-the-badge" alt="Excel openpyxl"/>
+</p>
+
+**🛡️ Confiabilidade e observabilidade**
+
+<p>
+  <img src="https://img.shields.io/badge/Idempotência-0F766E?style=for-the-badge" alt="Idempotência"/>
+  <img src="https://img.shields.io/badge/Retry%20backoff%20+%20jitter-0F766E?style=for-the-badge" alt="Retry backoff + jitter"/>
+  <img src="https://img.shields.io/badge/Circuit%20breaker-0F766E?style=for-the-badge" alt="Circuit breaker"/>
+  <img src="https://img.shields.io/badge/DLQ%20+%20replay%20seguro-0F766E?style=for-the-badge" alt="DLQ + replay seguro"/>
+  <img src="https://img.shields.io/badge/Logs%20estruturados-37474F?style=for-the-badge" alt="Logs estruturados"/>
+  <img src="https://img.shields.io/badge/SLOs-37474F?style=for-the-badge" alt="SLOs"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Human%20in%20the%20loop-5A4FCF?style=for-the-badge" alt="Human in the loop"/>
+</p>
+
+**⚙️ DevOps e qualidade**
+
+<p>
+  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages"/>
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"/>
+  <img src="https://img.shields.io/badge/Ruff-261230?style=for-the-badge&logo=ruff&logoColor=white" alt="Ruff"/>
+  <img src="https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white" alt="Mermaid"/>
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+</p>
+
+> Os itens aparecem no código dos repositórios abaixo, exceto Make, Intercom, Jira, Confluence, BigQuery, Power BI e MCP, que uso no trabalho. Stack completo com ícones em [diegomichelsen.github.io](https://diegomichelsen.github.io/#stack).
 
 ---
 
