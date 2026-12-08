@@ -30,7 +30,7 @@ Mais de **10 anos em Operações**, hoje como **Analista de Suporte N3 em Automa
 - 🔗 **Orquestração com n8n e webhooks**, APIs em **Python/FastAPI**, Docker Compose
 - 🛡️ **Confiabilidade**: idempotência (inclusive deduplicação de leads entre fontes), retry com backoff e jitter, circuit breaker, DLQ, alertas deduplicados
 - 📈 **Observabilidade**: logs estruturados, SLOs com error budget, métricas Prometheus
-- 🧪 **Qualidade de dados e testes**: validação de contrato, gabaritos plantados, LGPD (opt-out e base legal antes do contato, perfil cego, exclusão a pedido), equidade medida (regra dos 4/5 + Fisher), 218 testes com pytest, CI/CD com GitHub Actions
+- 🧪 **Qualidade de dados e testes**: validação de contrato, gabaritos plantados, LGPD (opt-out e base legal antes do contato, perfil cego, exclusão a pedido), equidade medida (regra dos 4/5 + Fisher), 232 testes com pytest, CI/CD com GitHub Actions
 - 📊 **Relatórios automáticos**: diário e semanal em HTML, PDF e e-mail, com funil e KPIs; agenda de entrevistas sem conflito com convite .ics
 
 **💼 Hoje, como N3 de Automação e Integrações:**
