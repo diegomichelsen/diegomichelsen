@@ -193,7 +193,7 @@
       <rect class="ring p2" x="930" y="152" width="156" height="76" rx="14" style="stroke:#818CF8"/>
       <rect class="core" x="930" y="152" width="156" height="76" rx="14"/>
       <text class="f cT" x="1008" y="186" text-anchor="middle">n8n + RAG + IA</text>
-      <text class="f nS" x="1008" y="208" text-anchor="middle">orquestração · agentes</text>
+      <text class="f nS" x="1008" y="208" text-anchor="middle">agentes · tools · MCP</text>
 
       <!-- Painel -->
       <rect class="ring p3" x="1136" y="152" width="104" height="76" rx="12"/>
